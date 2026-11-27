@@ -1,0 +1,6 @@
+{
+  "name": "E-Absensi Kampus",
+  "description": "Portal presensi akademik kampus berbasis QR Code, GPS, dan dasbor pemantauan kehadiran real-time dengan Supabase dan siap deploy ke Vercel.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
